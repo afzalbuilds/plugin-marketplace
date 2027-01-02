@@ -513,11 +513,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/FuelMyAgent/finance-markets-data.git",
-        "sha": "070dec7d1575bafabad4aa4a2d30fcca4fb6dc35"
+        "sha": "6bc8c59dc32083df7b224262b96c6a8412e6a054"
       },
       "homepage": "https://github.com/FuelMyAgent/finance-markets-data",
       "keywords": ["fuelmyagent finance markets data", "fuelmyagent finance"],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "FuelMyAgent",
         "email": "info@fuelmyagent.com",
