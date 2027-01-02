@@ -52,8 +52,8 @@
       }
     },
     "b2b-prospecting": {
-      "sha": "3d6838edd50a9395231edfe248e1a9f3fe6bd1a7",
-      "version": "1.0.1",
+      "sha": "becfa096731bce018cb9b5cd4411a7d46e9a05a8",
+      "version": "1.0.2",
       "components": {
         "agents": [
           {

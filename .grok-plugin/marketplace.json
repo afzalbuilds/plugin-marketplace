@@ -513,11 +513,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/FuelMyAgent/b2b-prospecting.git",
-        "sha": "3d6838edd50a9395231edfe248e1a9f3fe6bd1a7"
+        "sha": "becfa096731bce018cb9b5cd4411a7d46e9a05a8"
       },
       "homepage": "https://github.com/FuelMyAgent/b2b-prospecting",
       "keywords": ["fuelmyagent b2b prospecting", "fuelmyagent prospecting"],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "FuelMyAgent",
         "email": "info@fuelmyagent.com",
